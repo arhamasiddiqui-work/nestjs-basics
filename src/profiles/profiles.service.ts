@@ -45,7 +45,7 @@ export class ProfilesService {
     this.profiles.push(createdProfile);
     return createdProfile;
   }
-  
+
   update(id: string, updatedProfileDto: UpdateProfileData) {
     const matchingProfile = this.profiles.find(
       (exisitingProfile) => exisitingProfile.id === id,

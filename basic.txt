@@ -1,0 +1,31 @@
+running nestjs project-> pnpm start
+
+scaffolding via -> $ pnpm i -g @nestjs/cli
+$ nest new project-name
+
+formatting and linting : pnpm run format
+
+Upgrading packages
+pnpm i -g @nestjs/cli@latest @nestjs/schematics@latest
+
+dependency are injected through the constructor
+Decorators(@) attach metadata to classes or methods so NestJS can understand how they should behave.
+
+ create a module with the CLI, run $ nest g module [filename]
+
+ The following table lists the provided decorators and the platform-specific objects they represent:
+@Request(), @Req() ->	req
+@Response(), @Res()* ->	res
+@Next() ->	next
+@Session() ->	req.session
+@Param(key?: string) ->	req.params / req.params[key]
+@Body(key?: string)	 -> req.body / req.body[key]
+@Query(key?: string) ->	req.query / req.query[key]
+@Headers(name?: string) ->	req.headers / req.headers[name]
+
+arbitrary means -> personal choice, random, 
+dto-> data transfer object
+Delegate: To assign a task or responsibility to another person to complete on your behalf.
+
+(new ObjName())-> instance
+(ObjName)-> class
